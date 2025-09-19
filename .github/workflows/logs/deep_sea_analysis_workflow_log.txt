@@ -1,0 +1,4 @@
+Workflow: deep_sea_analysis_workflow
+Run Date: 2024-03-15
+Status: SUCCESS
+Output: Processed 1500 samples, 0 errors
